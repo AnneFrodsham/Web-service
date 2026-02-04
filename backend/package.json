@@ -1,0 +1,31 @@
+{
+  "name": "english-classroom-server",
+  "version": "1.0.0",
+  "description": "初中英语读写课堂云端服务器",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "education",
+    "english",
+    "classroom",
+    "websocket",
+    "realtime"
+  ],
+  "author": "English Classroom Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
